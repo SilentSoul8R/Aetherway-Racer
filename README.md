@@ -30,7 +30,8 @@
 You drive a brass motor-car down a highway floating through space. Change lanes, leap the toll-gates, dodge each system's hazards, and collect gold sovereigns while the road gets faster. Bank your earnings, buy better vehicles, and chart a path across the galaxy one hyperlane at a time.
 
 <p align="center">
-  ![Uploading Aetherway Star Systems 1x1.png…]()
+  <img width="2160" height="2160" alt="Aetherway Star Systems 1x1" src="https://github.com/user-attachments/assets/f87a51ef-538a-43d8-832d-0d93659e5cb4" />
+
 
 </p>
 
@@ -58,7 +59,8 @@ You drive a brass motor-car down a highway floating through space. Change lanes,
 | **Sirocco Wastes**: dunes, twin suns, sandstorms | **Cinder Throne**: volcanoes and rivers of fire | **Prism Gardens**: rainbow crystals, double coins |
 | **The Hollow Moon**: gravity so weak every leap becomes a flight | | |
 
-<p align="center">![Uploading Aetherway Key Art 4x5.png…]()
+<p align="center"><img width="2160" height="2700" alt="Aetherway Key Art 4x5" src="https://github.com/user-attachments/assets/1428c917-ea9f-4661-8923-88867f3b82ce" />
+
 </p>
 
 ---
