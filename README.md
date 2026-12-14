@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="media/banner.jpg" alt="The Aetherway Grand Prix: Remastered" width="100%">
+  <img width="3200" height="1800" alt="Aetherway Banner 16x9" src="https://github.com/user-attachments/assets/e0c2b46a-e396-4246-8f3e-00d44323a5f0" />
+
 </p>
 
 <h1 align="center">The Aetherway Grand Prix</h1>
@@ -29,8 +30,8 @@
 You drive a brass motor-car down a highway floating through space. Change lanes, leap the toll-gates, dodge each system's hazards, and collect gold sovereigns while the road gets faster. Bank your earnings, buy better vehicles, and chart a path across the galaxy one hyperlane at a time.
 
 <p align="center">
-  <img src="media/gameplay.jpg" alt="Gameplay in Aurelia Prime" width="49%">
-  <img src="media/galaxy-map.jpg" alt="The galaxy map" width="49%">
+  ![Uploading Aetherway Star Systems 1x1.png…]()
+
 </p>
 
 ### Features
@@ -57,7 +58,8 @@ You drive a brass motor-car down a highway floating through space. Change lanes,
 | **Sirocco Wastes**: dunes, twin suns, sandstorms | **Cinder Throne**: volcanoes and rivers of fire | **Prism Gardens**: rainbow crystals, double coins |
 | **The Hollow Moon**: gravity so weak every leap becomes a flight | | |
 
-<p align="center"><img src="media/star-systems.jpg" alt="Four of the sixteen star systems" width="70%"></p>
+<p align="center">![Uploading Aetherway Key Art 4x5.png…]()
+</p>
 
 ---
 
